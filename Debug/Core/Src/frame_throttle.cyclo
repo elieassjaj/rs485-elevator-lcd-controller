@@ -1,0 +1,5 @@
+../Core/Src/frame_throttle.c:12:13:payload_equal	5
+../Core/Src/frame_throttle.c:20:6:frame_throttle_init	1
+../Core/Src/frame_throttle.c:25:6:frame_throttle_reset	1
+../Core/Src/frame_throttle.c:34:6:frame_throttle_push	10
+../Core/Src/frame_throttle.c:61:6:frame_throttle_poll	8

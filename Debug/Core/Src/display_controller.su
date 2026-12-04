@@ -1,0 +1,16 @@
+../Core/Src/display_controller.c:19:13:show_floor_value	16	static
+../Core/Src/display_controller.c:31:13:blank_floor	16	static
+../Core/Src/display_controller.c:43:13:stop_motion_animation	16	static
+../Core/Src/display_controller.c:51:13:set_door_unknown	16	static
+../Core/Src/display_controller.c:60:13:set_door_closed	16	static
+../Core/Src/display_controller.c:68:13:apply_fault	16	static
+../Core/Src/display_controller.c:91:13:enter_link_lost	16	static
+../Core/Src/display_controller.c:113:13:apply_direction	24	static
+../Core/Src/display_controller.c:160:13:apply_normal	16	static
+../Core/Src/display_controller.c:189:13:apply_repair	16	static
+../Core/Src/display_controller.c:214:13:apply_pattern_as_floor	32	static
+../Core/Src/display_controller.c:236:13:apply_custom_pattern	16	static
+../Core/Src/display_controller.c:264:6:display_controller_init	16	static
+../Core/Src/display_controller.c:285:6:display_controller_on_link	16	static
+../Core/Src/display_controller.c:308:6:display_controller_on_frame	16	static
+../Core/Src/display_controller.c:369:6:display_controller_logic_fault_active	16	static

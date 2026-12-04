@@ -1,0 +1,2 @@
+../Core/Src/rs485_protocol.c:12:10:rs485_crc16_ccitt_false	32	static
+../Core/Src/rs485_protocol.c:36:8:rs485_build_display_state_frame	32	static

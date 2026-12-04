@@ -1,0 +1,2 @@
+../Core/Src/segment_patterns.c:41:18:segment_pattern_match_table	8
+../Core/Src/segment_patterns.c:82:18:segment_pattern_match	1
