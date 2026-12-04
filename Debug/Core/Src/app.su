@@ -1,0 +1,14 @@
+../Core/Src/app.c:29:13:op_show_floor	16	static
+../Core/Src/app.c:34:13:op_show_floor_unknown	8	static
+../Core/Src/app.c:39:13:op_set_motion	24	static
+../Core/Src/app.c:54:13:op_door_closed	8	static
+../Core/Src/app.c:60:13:op_door_unknown	8	static
+../Core/Src/app.c:66:13:op_arrive	16	static
+../Core/Src/app.c:71:13:op_link_error	16	static
+../Core/Src/app.c:76:13:op_logic_fault	16	static
+../Core/Src/app.c:81:13:op_show_repair_icon	8	static
+../Core/Src/app.c:115:13:status_led_update	32	static
+../Core/Src/app.c:140:6:app_init	8	static
+../Core/Src/app.c:155:6:app_run	24	static
+../Core/Src/app.c:193:29:app_get_controller	4	static
+../Core/Src/app.c:198:25:app_get_throttle	4	static

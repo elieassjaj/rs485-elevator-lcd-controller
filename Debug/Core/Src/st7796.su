@@ -1,0 +1,16 @@
+../Core/Src/st7796.c:8:13:ST7796_Select	8	static
+../Core/Src/st7796.c:13:13:ST7796_Deselect	8	static
+../Core/Src/st7796.c:18:13:ST7796_WriteCommand	16	static
+../Core/Src/st7796.c:26:13:ST7796_WriteData	16	static
+../Core/Src/st7796.c:34:13:ST7796_WriteData8	16	static
+../Core/Src/st7796.c:39:13:ST7796_HardwareReset	8	static
+../Core/Src/st7796.c:58:6:HAL_SPI_TxCpltCallback	16	static
+../Core/Src/st7796.c:66:6:ST7796_BeginPixelStream	8	static
+../Core/Src/st7796.c:72:6:ST7796_PushPixels	24	static
+../Core/Src/st7796.c:98:6:ST7796_EndPixelStream	8	static
+../Core/Src/st7796.c:103:10:ST7796_BlendColor565	40	static
+../Core/Src/st7796.c:117:6:ST7796_Init	8	static
+../Core/Src/st7796.c:145:6:ST7796_SetAddressWindow	32	static
+../Core/Src/st7796.c:162:6:ST7796_FillRect	32	static
+../Core/Src/st7796.c:191:6:ST7796_FillScreen	24	static
+../Core/Src/st7796.c:196:6:ST7796_FillTriangle	40	static

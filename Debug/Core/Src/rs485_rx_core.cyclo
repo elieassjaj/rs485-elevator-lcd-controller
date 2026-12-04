@@ -1,0 +1,16 @@
+../Core/Src/rs485_rx_core.c:26:13:update_link	7
+../Core/Src/rs485_rx_core.c:54:13:fifo_push	2
+../Core/Src/rs485_rx_core.c:68:13:drop_and_rescan	6
+../Core/Src/rs485_rx_core.c:99:13:header_fields_ok	6
+../Core/Src/rs485_rx_core.c:108:13:crc_ok	1
+../Core/Src/rs485_rx_core.c:118:13:accept_frame	4
+../Core/Src/rs485_rx_core.c:160:13:evaluate	5
+../Core/Src/rs485_rx_core.c:192:6:rs485_rx_core_init	1
+../Core/Src/rs485_rx_core.c:213:6:rs485_rx_core_restart_link	1
+../Core/Src/rs485_rx_core.c:221:6:rs485_rx_core_can_accept	1
+../Core/Src/rs485_rx_core.c:226:6:rs485_rx_core_feed	6
+../Core/Src/rs485_rx_core.c:273:6:rs485_rx_core_tick	3
+../Core/Src/rs485_rx_core.c:284:6:rs485_rx_core_pop	2
+../Core/Src/rs485_rx_core.c:296:6:rs485_rx_core_set_uart_fault	1
+../Core/Src/rs485_rx_core.c:302:20:rs485_rx_core_link	1
+../Core/Src/rs485_rx_core.c:307:25:rs485_rx_core_stats	1

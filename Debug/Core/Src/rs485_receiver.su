@@ -1,0 +1,13 @@
+../Core/Src/rs485_receiver.c:46:13:ring_push	24	static
+../Core/Src/rs485_receiver.c:60:13:ring_pop	24	static
+../Core/Src/rs485_receiver.c:76:13:rx_arm_from_isr	16	static
+../Core/Src/rs485_receiver.c:86:13:service_uart	32	static,ignoring_inline_asm
+../Core/Src/rs485_receiver.c:140:6:rs485_receiver_init	16	static
+../Core/Src/rs485_receiver.c:156:6:rs485_receiver_restart_link_timer	16	static
+../Core/Src/rs485_receiver.c:161:6:rs485_receiver_poll	24	static
+../Core/Src/rs485_receiver.c:177:6:rs485_receiver_pop_frame	16	static
+../Core/Src/rs485_receiver.c:182:20:rs485_receiver_link_state	8	static
+../Core/Src/rs485_receiver.c:187:25:rs485_receiver_stats	8	static
+../Core/Src/rs485_receiver.c:192:34:rs485_receiver_hw_stats	4	static
+../Core/Src/rs485_receiver.c:200:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/rs485_receiver.c:209:6:HAL_UART_ErrorCallback	24	static
